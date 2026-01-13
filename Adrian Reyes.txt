@@ -1,0 +1,9 @@
+Adrian Reyes Lopez 
+
+10-2
+
+introduzca sus numeros 
+
+que operacion quieres realizar?
+
+10/2 = 5 
